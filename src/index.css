@@ -1,0 +1,50 @@
+:root {
+  --cream: #e8f0f5;
+  --cream-dark: #e4edd9;
+  --ink: #0F0D0A;
+  --ink-mid: #2C2820;
+  --ink-muted: #1d1a17;
+  --ink-faint: #b8aca4;
+  --amber: #1a71c8;
+  --amber-light: #E8832A;
+  --amber-pale: #d8f1f5;
+  --rule: #322107;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Sora', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom cursor */
+* { cursor: none !important; }
+#custom-cursor {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  background: var(--amber);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease, width 0.2s ease, height 0.2s ease, background 0.2s ease;
+  mix-blend-mode: multiply;
+}
+#custom-cursor.expanded {
+  width: 40px;
+  height: 40px;
+  background: rgba(200,98,26,0.2);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--cream-dark); }
+::-webkit-scrollbar-thumb { background: var(--amber); }
